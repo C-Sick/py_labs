@@ -1,0 +1,7 @@
+class Product:
+    name = ''
+    descprition = ''
+    item_number = ''
+    manufractuer = ''
+    price  = 0.0
+
