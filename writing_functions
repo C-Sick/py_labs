@@ -1,0 +1,50 @@
+When writing functions 
+
+
+obvioulsy you can write them any way you want but when you want for example consider this function 
+
+from math import pow
+
+print(pow(5, 2))
+
+here console should print 5 ** 2 
+25
+
+
+you could have also written in the following mannner 
+
+
+from math import pow
+
+result = round(pow(2, 0.5))
+
+print(result)
+
+now RESULT is a variable container to store/collet information and simply disply it!
+
+its mostly used in this manner to parse information to other functions 
+
+
+def area_of_rec(lenght, width):
+    lenght = float(input("Enter a number: "))
+    width = float(input("Enter a number: "))
+    result = (lenght * width)
+    print(result)
+
+
+this is one way to write it but it woould be wrong
+
+correct way to write it 
+
+[CORRECT_CODE]
+
+def area_of_rect(lenght, width):
+    return lenght * width
+
+l = float(input("Enter a number: "))
+w = float(input("Enter a number: "))
+
+print("Area:", area_of_rec(l,w))
+
+[/CORRECT_CODE]
+

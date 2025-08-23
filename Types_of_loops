@@ -1,0 +1,35 @@
+Types of Loops
+
+Executing a Given statemnet 
+
+>>> for each pass in range(4):
+    print("its alive", end = " ")
+
+This Loop will print its alive its alive itsa alive its alive four times 
+
+The loop repeatedly calls one function which is the Print Function. The constant 4 on the first lne tells the look how many times this function is called. If we want to print 10 or 100 exclamations, we just change 4 to 10 
+
+
+>>>for <variable> in range (<an integer expression>(: 
+    <statment-1>
+
+    .
+
+    .
+
+
+    <statment-n>
+
+Count - Countrolled loop.
+
+>>> for count in range(4):
+    print(count, end = " ")
+
+0 1 2 3 
+
+Augemented Assisnment
+
+
+Loop Errors: Off by one Error
+
+

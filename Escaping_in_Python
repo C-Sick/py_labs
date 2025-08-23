@@ -1,0 +1,44 @@
+Some Escape sequences in Python
+
+\b Backspace
+\n Newline
+\t Horizontal tab
+\\ The \ character 
+\' Single quotation mark 
+\" Double quotation mark 
+
+The Backlas is used to escape sequences it must be escaped to appear as  a literal this. print( '\\') would display a single \ character. 
+
+
+The Orginical ASCII character set IS VERY IMPORTANT please google it when creating arrays
+
+you can use Pythons
+>>> ord('a') 97
+>>> ord ('A')
+>>> chr(65) 'A' 
+>>> chr(66) 'B" 
+
+to swtich between the character set and the numberic code futhermore you can use this to create varriable in a list to refer to 'A', 'B', 'C' in macine language 
+Here is that piece of code and how you can use it 
+
+letters = [chr(i) for i in range(65, 72)]
+print(lettters)
+
+Converting Variables
+if you type 6.78 in python console this is a *Float* type of Data so to convert it from float to int you would just do 
+ >>> int(6.75)
+6 
+>>> round(7.00)
+7
+>>> str(99)
+'99'
+
+for exmple: profit = 1000.55
+>>> print(('$) + profit) should give a trace error because profit is a string in this scenerio 
+to fix the problem you should firtst turn the string into a n integer 
+you woudl do this by the following editation 
+
+>>> print(('$' + str(profit))
+
+
+

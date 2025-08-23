@@ -1,0 +1,44 @@
+Calling Function
+
+A function is a chunck of code function often require something called an argument
+
+
+>>> round(7.5698) 
+
+in tis examplw 7.56699 is the argument.
+
+sometimes you can have more than one. When a function completes sends the info back to a variable or container it is called  returing a value. Function require an arguments a  specfic data set  to perfom a task when the task is complete it returns a value called retuning value.
+
+So when we type
+
+>>> math.pi  
+it spits out some answer pi = 3.1415925
+
+exammple 2
+
+>>> math.sqrt(2)
+
+Each time we call one of these fucntions we are calling a FUNCTION from the Math Module
+
+When we call functions like 
+
+>>>round(98.00091) 
+ 
+we are callin functions from the __builtin__ module 
+
+but when you Import stuff directly from this Modules you dont need to type their qualifiers their names over anad over again like 
+
+>>>math.sqrt(2)
+
+you just import stuff like this 
+
+>>> 
+     from math import pi, sqrt
+>>> 
+     print(pi, sqrt(2))
+
+See the distinction you did not call each moduclue specifically like Math.pi Math. sqr
+
+you imported the whole module and then made a refrence to it.
+
+
